@@ -499,7 +499,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
       <!-- ===================== 設定角色 ===================== -->
       <section class="chapter" id="config">
         <h2><span class="eyebrow">第一次使用</span>設定角色</h2>
-        <p><span class="ui">設定</span> 分頁決定每日任務要打哪些角色、打哪個副本。改完按 <span class="ui">儲存</span>，下一次開始任務時生效，不用重開程式。</p>
+        <p><span class="ui">設定</span> 分頁決定每日任務要打哪些角色。改完按 <span class="ui">儲存</span>，下一次開始任務時生效，不用重開程式。</p>
 
         <h3>slot 是角色在列表裡的位置</h3>
         <div class="two">
@@ -519,12 +519,12 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
           </figure>
         </div>
 
-        <h3>每隻角色要打的副本</h3>
+        <h3>每日混沌副本的角色</h3>
         <div class="two">
           <div class="prose">
             <ul>
-              <li>下拉選 <span class="ui">自動</span>、<span class="ui">涅夫塔2作戰</span>、<span class="ui">涅夫塔1作戰</span>、<span class="ui">亞比都斯3作戰</span>、<span class="ui">亞比都斯2作戰</span> 或 <span class="ui">亞比都斯1作戰</span>。</li>
-              <li><b>自動</b>：依序找 涅夫塔2 → 涅夫塔1 → 亞比都斯3 → 亞比都斯2 → 亞比都斯1，打第一個能進的；都不能打就只做公會簽到。</li>
+              <li>只要填 <span class="ui">slot</span> (角色在列表的位置)，<b>不需要設定每隻角色要打哪個副本</b>。</li>
+              <li>程式固定點戰況板上的「亞比都斯1作戰」打開庫爾湛前線視窗，遊戲會自動選最高的能打的副本 (例如涅夫塔2作戰)，程式直接按入場。</li>
               <li>混沌副本次數 <b>100 以上</b> 的角色才會進副本，不夠的角色直接跳過、不登入。</li>
               <li>不想打的角色按 <span class="ui">移除</span>；要加角色按 <span class="ui">+ 加一隻角色</span>。</li>
               <li><b>公會</b>：每隻角色一定會簽到；勾 <span class="ui">公會簽到後順便捐贈銀幣</span> 才會捐。</li>
@@ -538,9 +538,9 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
               <div class="appwin-body">
                 <div class="acard">
                   <h4>每日混沌副本 (Ctrl+F10) 的角色</h4>
-                  <div class="setrow"><span class="lbl">slot</span><span class="ainput">1</span><span class="ainput sel">涅夫塔1作戰</span><span class="abtn">移除</span></div>
-                  <div class="setrow"><span class="lbl">slot</span><span class="ainput">2</span><span class="ainput sel">涅夫塔1作戰</span><span class="abtn">移除</span></div>
-                  <div class="setrow"><span class="lbl">slot</span><span class="ainput">3</span><span class="ainput sel">自動</span><span class="abtn">移除</span></div>
+                  <div class="setrow"><span class="lbl">slot</span><span class="ainput">1</span><span class="abtn">移除</span></div>
+                  <div class="setrow"><span class="lbl">slot</span><span class="ainput">2</span><span class="abtn">移除</span></div>
+                  <div class="setrow"><span class="lbl">slot</span><span class="ainput">3</span><span class="abtn">移除</span></div>
                   <div class="arow"><span class="abtn">+ 加一隻角色</span></div>
                   <span class="acheck"><i class="on"></i>公會簽到後順便捐贈銀幣 (簽到一定會做)</span>
                   <span class="acheck"><i></i>所有角色處理完後從 ESC 選單自動關閉遊戲</span>
@@ -591,7 +591,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
             <ol>
               <li>照 slot 順序切換角色，次數不到 100 的跳過</li>
               <li>公會簽到，有勾就買血石商店的道具、捐贈銀幣、買成長支援商店的道具、修理裝備、領信件 (信件登入後比較晚才收進來，放最後)</li>
-              <li>領每週淨化任務獎勵，進混沌副本，照錄好的路線打完，直接換下一隻 (最後一隻打完才按左上的「離開」回到進副本前的地方)</li>
+              <li>固定點戰況板上的「亞比都斯1作戰」打開庫爾湛前線視窗 (遊戲自動選最高的能打的副本)，領每週淨化任務獎勵，按入場，照錄好的路線打完，直接換下一隻 (最後一隻打完才按左上的「離開」回到進副本前的地方)</li>
               <li>全部完成會發出提示音，有勾就關遊戲</li>
             </ol>
             <div class="foot">中途停掉再按一次會從頭跑：已經打過的角色次數扣掉了，會直接跳過。</div>
