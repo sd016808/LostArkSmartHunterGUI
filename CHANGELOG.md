@@ -2,6 +2,11 @@
 
 每一版改了什麼，內容跟 [Releases](https://github.com/sd016808/LostArkSmartHunterGUI/releases) 頁的說明相同 (由 publish_docs.ps1 自動產生)。下載最新版：https://github.com/sd016808/LostArkSmartHunterGUI/releases/latest
 
+## v1.39.0 (2026-12-22)
+
+- 成長支援商店、公會血石商店：某隻角色這週已經把清單買齊了，之後登入就不再打開那間商店 (每週四早上 9 點刷新後才會再開；清單或篩選改了也會再開)，省下每天檢查的時間
+- 血石 / 貨幣不夠沒買齊的，隔天照樣會開商店買
+
 ## v1.38.1 (2026-12-22)
 
 - 喝水：快捷列 7、8、9 格改按手把 LB+RB+X / Y / B (跟 F1、5、6 一樣全部用手把按)，不再按鍵盤
