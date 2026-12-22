@@ -2,6 +2,10 @@
 
 每一版改了什麼，內容跟 [Releases](https://github.com/sd016808/LostArkSmartHunterGUI/releases) 頁的說明相同 (由 publish_docs.ps1 自動產生)。下載最新版：https://github.com/sd016808/LostArkSmartHunterGUI/releases/latest
 
+## v1.38.1 (2026-12-22)
+
+- 喝水：快捷列 7、8、9 格改按手把 LB+RB+X / Y / B (跟 F1、5、6 一樣全部用手把按)，不再按鍵盤
+
 ## v1.38.0 (2026-12-22)
 
 - 喝水改成自動偵測：自動戰鬥時血量低於一半，會看右下快捷列 F1、5、6、7、8、9 放了哪些治癒藥水，有好幾種就喝最高級的 (祕技 > 祕傳 > 神祕 > 祝福 > 神聖 > 達人 > 高級)；一個都沒有就不喝
